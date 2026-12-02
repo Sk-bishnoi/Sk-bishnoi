@@ -17,7 +17,7 @@
 
 - 💻 Check out my projects on [GitHub](https://github.com/Sk-bishnoi).
 
-- 📫 Reach me at **sk04m2001@gmail.com**
+- 📫 Reach me at **sureshk.interview@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
